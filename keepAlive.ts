@@ -24,6 +24,4 @@ const pingFunction = async () => {
     }
 }
 
-const job = new cron.CronJob("*/14 * * * *", pingFunction);
-
-job.start();
+await pingFunction();
