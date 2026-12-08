@@ -14,4 +14,5 @@ jobs:
           runtime: node@24
           cache: true
       - run: pnpm install --frozen-lockfile
-      - run: node keepAlive.ts
+      - run: node keepAlive.
+      
