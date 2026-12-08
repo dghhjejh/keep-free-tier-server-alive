@@ -11,7 +11,7 @@ jobs:
       - uses: pnpm/setup@v1
         with:
           version: 11
-          runtime: node@22
+          runtime: node@24
           cache: true
       - run: pnpm install --frozen-lockfile
       - run: node keepAlive.ts
